@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Central Bank of Uzbekistan — 73 rates, first 60 shown. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-04 by Central Bank of Uzbekistan — 74 rates, first 60 shown. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -64,6 +64,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | ILS | UZS | reference | 3694.74 |
 | INR | UZS | reference | 129.69 |
 | IQD | UZS | reference | 7.95 |
+| IRR | UZS | reference | 0.006 |
 | ISK | UZS | reference | 95.33 |
 | JOD | UZS | reference | 17005.68 |
 | JPY | UZS | reference | 75.17 |
@@ -95,7 +96,6 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | SDG | UZS | reference | 20.09 |
 | SEK | UZS | reference | 1163.56 |
 | SGD | UZS | reference | 9318.36 |
-| SYP | UZS | reference | 98.81 |
 
 </details>
 
