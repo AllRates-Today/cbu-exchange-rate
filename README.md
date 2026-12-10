@@ -32,22 +32,74 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Central Bank of Uzbekistan — 8 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-10 by Central Bank of Uzbekistan — 74 rates, first 60 shown. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| CHF | UZS | reference | 14217.53 |
-| CNY | UZS | reference | 1815.72 |
-| EUR | UZS | reference | 13153.62 |
-| GBP | UZS | reference | 15732.55 |
-| JPY | UZS | reference | 75.46 |
-| KZT | UZS | reference | 26.33 |
-| RUB | UZS | reference | 145.69 |
-| USD | UZS | reference | 12101.96 |
+| AED | UZS | reference | 3300.05 |
+| AFN | UZS | reference | 181.19 |
+| AMD | UZS | reference | 33.74 |
+| ARS | UZS | reference | 7.48 |
+| AUD | UZS | reference | 7980.73 |
+| AZN | UZS | reference | 7130.24 |
+| BDT | UZS | reference | 97.36 |
+| BHD | UZS | reference | 32152.25 |
+| BND | UZS | reference | 9372.46 |
+| BRL | UZS | reference | 2123.39 |
+| BYN | UZS | reference | 4009.86 |
+| CAD | UZS | reference | 8504.46 |
+| CHF | UZS | reference | 14178.73 |
+| CNY | UZS | reference | 1815.99 |
+| CUP | UZS | reference | 505.06 |
+| CZK | UZS | reference | 538.87 |
+| DKK | UZS | reference | 1763.04 |
+| DZD | UZS | reference | 87.48 |
+| EGP | UZS | reference | 223.97 |
+| EUR | UZS | reference | 13177.17 |
+| GBP | UZS | reference | 15800.24 |
+| GEL | UZS | reference | 4685.5 |
+| HKD | UZS | reference | 1548.51 |
+| HUF | UZS | reference | 35.77 |
+| IDR | UZS | reference | 0.66 |
+| ILS | UZS | reference | 3687.12 |
+| INR | UZS | reference | 130.99 |
+| IQD | UZS | reference | 8 |
+| IRR | UZS | reference | 0.06 |
+| ISK | UZS | reference | 96.32 |
+| JOD | UZS | reference | 17096.47 |
+| JPY | UZS | reference | 75.16 |
+| KGS | UZS | reference | 138.57 |
+| KHR | UZS | reference | 2.97 |
+| KRW | UZS | reference | 9.18 |
+| KWD | UZS | reference | 39177.12 |
+| KZT | UZS | reference | 25.89 |
+| LAK | UZS | reference | 0.54 |
+| LBP | UZS | reference | 0.14 |
+| LYD | UZS | reference | 1866.47 |
+| MAD | UZS | reference | 1196.02 |
+| MDL | UZS | reference | 656.21 |
+| MMK | UZS | reference | 5.77 |
+| MNT | UZS | reference | 3.35 |
+| MXN | UZS | reference | 611.75 |
+| MYR | UZS | reference | 2932.48 |
+| NOK | UZS | reference | 1229.85 |
+| NZD | UZS | reference | 6574.65 |
+| OMR | UZS | reference | 31484.16 |
+| PHP | UZS | reference | 188.75 |
+| PKR | UZS | reference | 43.85 |
+| PLN | UZS | reference | 2961.5 |
+| QAR | UZS | reference | 3327.4 |
+| RON | UZS | reference | 2463.05 |
+| RSD | UZS | reference | 111.93 |
+| RUB | UZS | reference | 146.96 |
+| SAR | UZS | reference | 3228.33 |
+| SDG | UZS | reference | 20.2 |
+| SEK | UZS | reference | 1171.68 |
+| SGD | UZS | reference | 9372.46 |
 
 </details>
 
-Source: [Official rates published by CBU, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/cbu/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
+[Full table on the Central Bank of Uzbekistan rates page](https://allratestoday.com/central-bank-rates-api/cbu/) · Source: [Official rates published by CBU, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/cbu/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
